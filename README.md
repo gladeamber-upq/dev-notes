@@ -9,6 +9,7 @@ context, but the snippets are copy-pasteable.
 - [Go context cancellation](go/context.md)
 - [Reading a Postgres EXPLAIN plan](postgres/explain.md)
 - [Linux permissions](linux/permissions.md)
+- [TCP connection teardown](networking/tcp-close.md)
 
 ## Why a repo
 
